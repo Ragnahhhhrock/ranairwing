@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrestor wires, bolters and the hook · RAN Air Wing</title>
+<meta name="description" content="How a landing is judged in the sim: five wires, what counts as a trap, a bolter or a crash.">
+<link rel="canonical" href="https://ranairwing.com/blog/wires-bolters-and-the-hook/">
+<link rel="alternate" type="application/rss+xml" title="RAN Air Wing dev blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/blog/style.css">
+<meta property="og:site_name" content="RAN Air Wing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Arrestor wires, bolters and the hook">
+<meta property="og:description" content="How a landing is judged in the sim: five wires, what counts as a trap, a bolter or a crash.">
+<meta property="og:url" content="https://ranairwing.com/blog/wires-bolters-and-the-hook/">
+<meta property="og:image" content="https://ranairwing.com/blog/img/s17-wires.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arrestor wires, bolters and the hook">
+<meta name="twitter:description" content="How a landing is judged in the sim: five wires, what counts as a trap, a bolter or a crash.">
+<meta name="twitter:image" content="https://ranairwing.com/blog/img/s17-wires.jpg">
+<meta name="theme-color" content="#0b1622">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Arrestor wires, bolters and the hook", "description": "How a landing is judged in the sim: five wires, what counts as a trap, a bolter or a crash.", "datePublished": "2026-11-29T06:24+08:00", "dateModified": "2026-11-29T06:24+08:00", "image": "https://ranairwing.com/blog/img/s17-wires.jpg", "mainEntityOfPage": "https://ranairwing.com/blog/wires-bolters-and-the-hook/", "author": {"@type": "Person", "name": "Mal Gordon"}, "publisher": {"@type": "Organization", "name": "RAN Air Wing"}}</script><meta property="article:published_time" content="2026-11-29T06:24+08:00"><meta property="article:tag" content="Carrier operations">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZE9XML6B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZE9XML6B');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/blog/">RAN Air Wing<small>HMAS Melbourne (R21) flight sim · dev blog</small></a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/stats/">Stats</a><a href="/about.html">About</a><a href="/blog/feed.xml">RSS</a><a class="btn" href="/">Fly the sim</a></nav>
+</div></header>
+<main><div class="wrap">
+<article class="post">
+<p class="chips"><a class="chip" href="/blog/category/carrier-ops/">Carrier operations</a></p>
+<h1>Arrestor wires, bolters and the hook</h1>
+<div class="meta"><time datetime="2026-11-29T06:24+08:00">29 November 2026</time> · 2 min read</div>
+<p class="lede">How a landing is judged in the sim: five wires, what counts as a trap, a bolter or a crash.</p>
+<figure class="hero"><img src="/blog/img/s17-wires.jpg" width="1280" height="720" alt="The island camera looking aft along the flight deck toward the stern, with the white and yellow deck markings and the red foul line."><figcaption>Screenshot from the sim. Island camera, 14:00, sea state 2, ship at 22 kn.</figcaption></figure>
+<p>A carrier landing is a controlled crash onto a short deck. The aircraft's tail hook has to catch a cross-deck wire, and the wire's arrestor gear stops the aircraft within the landing area.</p>
+<h2>The sim's wires</h2>
+<p>Five wires are modelled, spaced 6 m apart along the angled deck. The count and spacing are approximate: the drawings were not clear enough to confirm them.</p>
+<h2>What counts as a trap</h2>
+<p>All of these must be true at touchdown:</p>
+<ul>
+<li>The hook is down.</li>
+<li>You are moving faster than about 29 kn over the deck.</li>
+<li>You are within 11 m of the angled deck's centreline.</li>
+<li>The hook touches down short of the last wire.</li>
+</ul>
+<p>The sim then says which wire you caught and your sink rate, for example "Trapped: 3 wire, 650 fpm sink", and the TRAPS counter increases.</p>
+<h2>A bolter</h2>
+<p>If you touch down beyond the wires, off the centreline, or with the hook up, and you are still moving fast, you have a bolter. With the hook down the sim says "Bolter! Full power and go around." With the hook up it says "Hook up: touch and go." Add full power and fly another circuit. The angled deck is what makes this possible: see <a href="/blog/the-angled-deck/">the angled deck</a>.</p>
+<h2>When touchdown goes wrong</h2>
+<p>The sim ends a landing with a crash if you arrive:</p>
+<ul>
+<li><strong>Banked.</strong> More than about 21 degrees of bank: wing strike. Fatal.</li>
+<li><strong>Nose too high.</strong> Beyond about 25 degrees: tail strike. The aircraft is damaged and the pilot survives.</li>
+<li><strong>Nose too low.</strong> Beyond about 10 degrees nose-down: nose-first touchdown. Also survivable.</li>
+<li><strong>Too fast down.</strong> A sink rate over about 1,570 fpm collapses the gear. Above about 2,560 fpm that is fatal.</li>
+</ul>
+<p>You can also crash on deck by hitting something: a parked aircraft, a tractor, the island, a towed aircraft, the parked helicopter or an open lift well. If you are moving faster than about 23 kn it is fatal.</p>
+<p>After a crash the sim resets you on the carrier a few seconds later. The <a href="/blog/the-stats-panel/">stats panel</a> keeps count.</p>
+<h2>Tips</h2>
+<ul>
+<li>Do not flare. The deck is not a runway.</li>
+<li>A steady, small sink rate is better than a flat one that floats past the wires.</li>
+<li>Keep the hook down from step 4 of the approach until the aircraft has stopped.</li>
+</ul>
+<aside class="panel cta"><p>Launch from the catapult, fly the pattern and land on the angled deck, in your browser.</p><a class="btn" href="/">Fly the sim</a></aside>
+
+<div class="share" data-url="https://ranairwing.com/blog/wires-bolters-and-the-hook/" data-title="Arrestor wires, bolters and the hook" data-slug="wires-bolters-and-the-hook"><span class="label">Share</span><a data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Franairwing.com%2Fblog%2Fwires-bolters-and-the-hook%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a><a data-method="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Franairwing.com%2Fblog%2Fwires-bolters-and-the-hook%2F&text=Arrestor%20wires%2C%20bolters%20and%20the%20hook" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a><a data-method="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Franairwing.com%2Fblog%2Fwires-bolters-and-the-hook%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a><a data-method="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Franairwing.com%2Fblog%2Fwires-bolters-and-the-hook%2F&title=Arrestor%20wires%2C%20bolters%20and%20the%20hook" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a><a data-method="email" href="mailto:?subject=Arrestor%20wires%2C%20bolters%20and%20the%20hook&body=https%3A%2F%2Franairwing.com%2Fblog%2Fwires-bolters-and-the-hook%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Email">Email</a><button type="button" data-copy>Copy link</button><button type="button" data-native hidden>Share…</button></div>
+<p class="meta">Filed under <a href="/blog/category/carrier-ops/">Carrier operations</a></p>
+<nav class="adj" aria-label="More posts"><a class="prev" href="/blog/approach-and-trap-step-by-step/"><span class="label">&larr; Previous</span><span>Approach and arrested landing, step by step</span></a><span></span></nav>
+<section class="related"><h3>More like this</h3><ul><li><a href="/blog/approach-and-trap-step-by-step/">Approach and arrested landing, step by step</a> <span class="meta">· 28 November 2026</span></li><li><a href="/blog/the-ball/">The ball: how the landing aid works in the sim</a> <span class="meta">· 27 November 2026</span></li><li><a href="/blog/home-screen-camera-director/">The home screen now cuts between launches, landings and the escorts</a> <span class="meta">· 25 November 2026</span></li></ul></section>
+</article>
+</div></main>
+<footer><div class="wrap">RAN Air Wing is an independent fan project. Screenshots are from the sim. <a href="/">Fly the sim</a> · <a href="/stats/">Stats</a> · <a href="/about.html">About</a> · <a href="/blog/feed.xml">RSS</a> · <a href="https://malgordon.com" rel="noopener">Another Mal Gordon creation</a></div></footer>
+<script src="/blog/share.js" defer></script>
+</body></html>
