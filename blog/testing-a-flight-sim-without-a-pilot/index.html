@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing a flight sim without a pilot · RAN Air Wing</title>
+<meta name="description" content="How scripts fly the sim in a headless browser to check launches, landings and the tutorial, and what that cannot tell you.">
+<link rel="canonical" href="https://ranairwing.com/blog/testing-a-flight-sim-without-a-pilot/">
+<link rel="alternate" type="application/rss+xml" title="RAN Air Wing dev blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/blog/style.css">
+<meta property="og:site_name" content="RAN Air Wing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Testing a flight sim without a pilot">
+<meta property="og:description" content="How scripts fly the sim in a headless browser to check launches, landings and the tutorial, and what that cannot tell you.">
+<meta property="og:url" content="https://ranairwing.com/blog/testing-a-flight-sim-without-a-pilot/">
+<meta property="og:image" content="https://ranairwing.com/blog/img/s18-testing.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Testing a flight sim without a pilot">
+<meta name="twitter:description" content="How scripts fly the sim in a headless browser to check launches, landings and the tutorial, and what that cannot tell you.">
+<meta name="twitter:image" content="https://ranairwing.com/blog/img/s18-testing.jpg">
+<meta name="theme-color" content="#0b1622">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Testing a flight sim without a pilot", "description": "How scripts fly the sim in a headless browser to check launches, landings and the tutorial, and what that cannot tell you.", "datePublished": "2026-11-30T17:18+08:00", "dateModified": "2026-11-30T17:18+08:00", "image": "https://ranairwing.com/blog/img/s18-testing.jpg", "mainEntityOfPage": "https://ranairwing.com/blog/testing-a-flight-sim-without-a-pilot/", "author": {"@type": "Person", "name": "Mal Gordon"}, "publisher": {"@type": "Organization", "name": "RAN Air Wing"}}</script><meta property="article:published_time" content="2026-11-30T17:18+08:00"><meta property="article:tag" content="Dev diary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZE9XML6B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZE9XML6B');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/blog/">RAN Air Wing<small>HMAS Melbourne (R21) flight sim · dev blog</small></a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/stats/">Stats</a><a href="/about.html">About</a><a href="/blog/feed.xml">RSS</a><a class="btn" href="/">Fly the sim</a></nav>
+</div></header>
+<main><div class="wrap">
+<article class="post">
+<p class="chips"><a class="chip" href="/blog/category/dev-diary/">Dev diary</a></p>
+<h1>Testing a flight sim without a pilot</h1>
+<div class="meta"><time datetime="2026-11-30T17:18+08:00">30 November 2026</time> · 2 min read</div>
+<p class="lede">How scripts fly the sim in a headless browser to check launches, landings and the tutorial, and what that cannot tell you.</p>
+<figure class="hero"><img src="/blog/img/s18-testing.jpg" width="1280" height="720" alt="A Skyhawk on approach seen from behind on the chase camera in the late afternoon, with the ship ahead."><figcaption>Screenshot from the sim. Chase camera, 17:15, sea state 3, ship at 22 kn.</figcaption></figure>
+<p>A flight sim is hard to test by looking at it. Does the tutorial still work after a change to the flight model? Does the ship still pitch correctly at sea state 5? Checking by hand every time does not scale.</p>
+<h2>How the tests work</h2>
+<ul>
+<li>The sim runs in a headless Chrome with software rendering, so no graphics card is needed.</li>
+<li>A debug handle on the page lets a script press keys, change the sea state, jump the simulation forward in time and read the aircraft's state.</li>
+<li>Scripts launch from the catapult, fly the approach and check what happens: trap or bolter, crash or not.</li>
+</ul>
+<h2>Flying the tutorial by script</h2>
+<p>The guided tutorial was tested by a script that presses only the keys the tutorial asks for, as a new player would. It checks that every step completes and that the lesson ends in a trap. Running it several times at different wave phases shows how reliable it is. When a step was too strict, such as the limit on nose-down attitude at touchdown, the tests showed it and the limit was loosened.</p>
+<h2>Screenshots</h2>
+<p>The images on this blog come from the same machinery. A script sets the camera, time of day, sea state and ship speed, lets the sim run for a few seconds, and saves the frame. That keeps every screenshot honest: it shows what the sim really draws.</p>
+<h2>What tests cannot do</h2>
+<ul>
+<li><strong>Sound.</strong> A script can check that a sound was triggered. It cannot hear whether it sounds right.</li>
+<li><strong>Feel.</strong> Whether the aircraft feels right on a keyboard is a human judgement.</li>
+<li><strong>Real-world accuracy.</strong> Tests check that the sim does what the code says, not that the code matches the real ship.</li>
+</ul>
+<p>So the sim still needs people to fly it and say what they think. Feedback is welcome at <a href="mailto:contact@ranairwing.com">contact@ranairwing.com</a>.</p>
+<aside class="panel cta"><p>Launch from the catapult, fly the pattern and land on the angled deck, in your browser.</p><a class="btn" href="/">Fly the sim</a></aside>
+
+<div class="share" data-url="https://ranairwing.com/blog/testing-a-flight-sim-without-a-pilot/" data-title="Testing a flight sim without a pilot" data-slug="testing-a-flight-sim-without-a-pilot"><span class="label">Share</span><a data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Franairwing.com%2Fblog%2Ftesting-a-flight-sim-without-a-pilot%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a><a data-method="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Franairwing.com%2Fblog%2Ftesting-a-flight-sim-without-a-pilot%2F&text=Testing%20a%20flight%20sim%20without%20a%20pilot" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a><a data-method="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Franairwing.com%2Fblog%2Ftesting-a-flight-sim-without-a-pilot%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a><a data-method="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Franairwing.com%2Fblog%2Ftesting-a-flight-sim-without-a-pilot%2F&title=Testing%20a%20flight%20sim%20without%20a%20pilot" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a><a data-method="email" href="mailto:?subject=Testing%20a%20flight%20sim%20without%20a%20pilot&body=https%3A%2F%2Franairwing.com%2Fblog%2Ftesting-a-flight-sim-without-a-pilot%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Email">Email</a><button type="button" data-copy>Copy link</button><button type="button" data-native hidden>Share…</button></div>
+<p class="meta">Filed under <a href="/blog/category/dev-diary/">Dev diary</a></p>
+<nav class="adj" aria-label="More posts"><a class="prev" href="/blog/1967-69-the-refit-that-made-her-a-jet-carrier/"><span class="label">&larr; Previous</span><span>1967-69: the refit that made her a jet carrier</span></a><span></span></nav>
+<section class="related"><h3>More like this</h3><ul><li><a href="/blog/deck-sounds/">Making the deck sound right</a> <span class="meta">· 26 November 2026</span></li><li><a href="/blog/home-screen-camera-director/">The home screen now cuts between launches, landings and the escorts</a> <span class="meta">· 25 November 2026</span></li><li><a href="/blog/crash-orbit-camera/">After a crash, the camera circles the wreck</a> <span class="meta">· 25 November 2026</span></li></ul></section>
+</article>
+</div></main>
+<footer><div class="wrap">RAN Air Wing is an independent fan project. Screenshots are from the sim. <a href="/">Fly the sim</a> · <a href="/stats/">Stats</a> · <a href="/about.html">About</a> · <a href="/blog/feed.xml">RSS</a> · <a href="https://malgordon.com" rel="noopener">Another Mal Gordon creation</a></div></footer>
+<script src="/blog/share.js" defer></script>
+</body></html>
