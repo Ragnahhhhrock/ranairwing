@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reading the HUD · RAN Air Wing</title>
+<meta name="description" content="What each number and symbol in the flight HUD and the side panels means.">
+<link rel="canonical" href="https://ranairwing.com/blog/reading-the-hud/">
+<link rel="alternate" type="application/rss+xml" title="RAN Air Wing dev blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/blog/style.css">
+<meta property="og:site_name" content="RAN Air Wing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reading the HUD">
+<meta property="og:description" content="What each number and symbol in the flight HUD and the side panels means.">
+<meta property="og:url" content="https://ranairwing.com/blog/reading-the-hud/">
+<meta property="og:image" content="https://ranairwing.com/blog/img/s24-hud.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Reading the HUD">
+<meta name="twitter:description" content="What each number and symbol in the flight HUD and the side panels means.">
+<meta name="twitter:image" content="https://ranairwing.com/blog/img/s24-hud.jpg">
+<meta name="theme-color" content="#0b1622">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Reading the HUD", "description": "What each number and symbol in the flight HUD and the side panels means.", "datePublished": "2026-12-06T06:58+08:00", "dateModified": "2026-12-06T06:58+08:00", "image": "https://ranairwing.com/blog/img/s24-hud.jpg", "mainEntityOfPage": "https://ranairwing.com/blog/reading-the-hud/", "author": {"@type": "Person", "name": "Mal Gordon"}, "publisher": {"@type": "Organization", "name": "RAN Air Wing"}}</script><meta property="article:published_time" content="2026-12-06T06:58+08:00"><meta property="article:tag" content="How to fly">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZE9XML6B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZE9XML6B');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/blog/">RAN Air Wing<small>HMAS Melbourne (R21) flight sim · dev blog</small></a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/stats/">Stats</a><a href="/about.html">About</a><a href="/blog/feed.xml">RSS</a><a class="btn" href="/">Fly the sim</a></nav>
+</div></header>
+<main><div class="wrap">
+<article class="post">
+<p class="chips"><a class="chip" href="/blog/category/how-to-fly/">How to fly</a></p>
+<h1>Reading the HUD</h1>
+<div class="meta"><time datetime="2026-12-06T06:58+08:00">6 December 2026</time> · 1 min read</div>
+<p class="lede">What each number and symbol in the flight HUD and the side panels means.</p>
+<figure class="hero"><img src="/blog/img/s24-hud.jpg" width="1280" height="720" alt="The cockpit view on approach, with the HUD showing speed, altitude, pitch ladder, ball and angle-of-attack indicator."><figcaption>Screenshot from the sim. Cockpit camera, 13:00, sea state 3, ship at 22 kn.</figcaption></figure>
+<h2>In the HUD</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Where</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KNOTS</td>
+<td>Left</td>
+<td>Indicated airspeed</td>
+</tr>
+<tr>
+<td>g</td>
+<td>Under KNOTS</td>
+<td>Load factor</td>
+</tr>
+<tr>
+<td>AoA</td>
+<td>Left, lower</td>
+<td>Angle of attack in degrees, with the indexer: amber doughnut on speed, red chevron fast, green chevron slow</td>
+</tr>
+<tr>
+<td>FEET</td>
+<td>Right</td>
+<td>Altitude</td>
+</tr>
+<tr>
+<td>fpm</td>
+<td>Under FEET</td>
+<td>Climb or descent rate, in feet per minute</td>
+</tr>
+<tr>
+<td>BALL</td>
+<td>Right, lower</td>
+<td>Glidepath, only near the ship. See <a href="/blog/the-ball/">the ball</a></td>
+</tr>
+<tr>
+<td>LINED UP</td>
+<td>Under the ball</td>
+<td>Line-up with the angled deck, with COME LEFT or COME RIGHT</td>
+</tr>
+<tr>
+<td>nm</td>
+<td>Under that</td>
+<td>Range to the deck</td>
+</tr>
+<tr>
+<td>THR and RPM</td>
+<td>Bottom centre</td>
+<td>Throttle setting, and the engine's actual RPM, which follows the throttle with a lag</td>
+</tr>
+<tr>
+<td>GEAR, FLAP, HOOK, BRK</td>
+<td>Bottom</td>
+<td>Lit when gear is down, flaps are out, the hook is down and speedbrakes are out</td>
+</tr>
+<tr>
+<td>STALL</td>
+<td>Centre</td>
+<td>Shown above 16.5 degrees of angle of attack</td>
+</tr>
+</tbody>
+</table>
+<p>Messages such as "Launch!", "Trapped: 3 wire" and "Bolter!" appear in the upper centre.</p>
+<h2>In the side panels</h2>
+<p>The panel at bottom left shows the ship:</p>
+<ul>
+<li><strong>HDG.</strong> The ship's heading, fixed at 250 degrees.</li>
+<li><strong>SPEED.</strong> Ship speed.</li>
+<li><strong>WIND.</strong> True wind direction and speed.</li>
+<li><strong>WIND OVER DECK.</strong> Wind plus ship speed.</li>
+<li><strong>PITCH, ROLL, HEAVE.</strong> The ship's motion.</li>
+<li><strong>TRAPS, AIRCRAFT LOST, PILOTS LOST.</strong> Your tally. See <a href="/blog/the-stats-panel/">traps, losses and the stats panel</a>.</li>
+</ul>
+<h2>Tips</h2>
+<ul>
+<li>On approach, the numbers to watch are KNOTS (or the indexer), fpm and the ball.</li>
+<li>The HUD is drawn in green and amber on purpose, so it stays readable against both sea and sky.</li>
+</ul>
+<aside class="panel cta"><p>Launch from the catapult, fly the pattern and land on the angled deck, in your browser.</p><a class="btn" href="/">Fly the sim</a></aside>
+
+<div class="share" data-url="https://ranairwing.com/blog/reading-the-hud/" data-title="Reading the HUD" data-slug="reading-the-hud"><span class="label">Share</span><a data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Franairwing.com%2Fblog%2Freading-the-hud%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a><a data-method="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Franairwing.com%2Fblog%2Freading-the-hud%2F&text=Reading%20the%20HUD" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a><a data-method="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Franairwing.com%2Fblog%2Freading-the-hud%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a><a data-method="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Franairwing.com%2Fblog%2Freading-the-hud%2F&title=Reading%20the%20HUD" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a><a data-method="email" href="mailto:?subject=Reading%20the%20HUD&body=https%3A%2F%2Franairwing.com%2Fblog%2Freading-the-hud%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Email">Email</a><button type="button" data-copy>Copy link</button><button type="button" data-native hidden>Share…</button></div>
+<p class="meta">Filed under <a href="/blog/category/how-to-fly/">How to fly</a></p>
+<nav class="adj" aria-label="More posts"><a class="prev" href="/blog/5-december-1976-the-fire-at-nowra/"><span class="label">&larr; Previous</span><span>5 December 1976: the fire at Nowra</span></a><a class="next" href="/blog/1977-melbourne-goes-to-the-silver-jubilee-review/"><span class="label">Next &rarr;</span><span>1977: Melbourne goes to the Silver Jubilee Review</span></a></nav>
+<section class="related"><h3>More like this</h3><ul><li><a href="/blog/flying-at-dawn-noon-and-dusk/">Dawn, noon and dusk: the time-of-day slider</a> <span class="meta">· 5 December 2026</span></li><li><a href="/blog/the-guided-tutorial/">The guided tutorial</a> <span class="meta">· 2 December 2026</span></li><li><a href="/blog/landing-in-rough-seas/">Landing in rough seas: sea state and ship motion</a> <span class="meta">· 1 December 2026</span></li></ul></section>
+</article>
+</div></main>
+<footer><div class="wrap">RAN Air Wing is an independent fan project. Screenshots are from the sim. <a href="/">Fly the sim</a> · <a href="/stats/">Stats</a> · <a href="/about.html">About</a> · <a href="/blog/feed.xml">RSS</a> · <a href="https://malgordon.com" rel="noopener">Another Mal Gordon creation</a></div></footer>
+<script src="/blog/share.js" defer></script>
+</body></html>
