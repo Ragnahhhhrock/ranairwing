@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crashes, ejecting and the counters · RAN Air Wing</title>
+<meta name="description" content="What happens in the sim when things go wrong, how to eject, and how the sim keeps score.">
+<link rel="canonical" href="https://ranairwing.com/blog/crashes-and-ejecting/">
+<link rel="alternate" type="application/rss+xml" title="RAN Air Wing dev blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/blog/style.css">
+<meta property="og:site_name" content="RAN Air Wing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Crashes, ejecting and the counters">
+<meta property="og:description" content="What happens in the sim when things go wrong, how to eject, and how the sim keeps score.">
+<meta property="og:url" content="https://ranairwing.com/blog/crashes-and-ejecting/">
+<meta property="og:image" content="https://ranairwing.com/blog/img/s28-eject.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Crashes, ejecting and the counters">
+<meta name="twitter:description" content="What happens in the sim when things go wrong, how to eject, and how the sim keeps score.">
+<meta name="twitter:image" content="https://ranairwing.com/blog/img/s28-eject.jpg">
+<meta name="theme-color" content="#0b1622">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Crashes, ejecting and the counters", "description": "What happens in the sim when things go wrong, how to eject, and how the sim keeps score.", "datePublished": "2026-12-10T10:59+08:00", "dateModified": "2026-12-10T10:59+08:00", "image": "https://ranairwing.com/blog/img/s28-eject.jpg", "mainEntityOfPage": "https://ranairwing.com/blog/crashes-and-ejecting/", "author": {"@type": "Person", "name": "Mal Gordon"}, "publisher": {"@type": "Organization", "name": "RAN Air Wing"}}</script><meta property="article:published_time" content="2026-12-10T10:59+08:00"><meta property="article:tag" content="How to fly"><meta property="article:tag" content="Dev diary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZE9XML6B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZE9XML6B');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/blog/">RAN Air Wing<small>HMAS Melbourne (R21) flight sim · dev blog</small></a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/stats/">Stats</a><a href="/about.html">About</a><a href="/blog/feed.xml">RSS</a><a class="btn" href="/">Fly the sim</a></nav>
+</div></header>
+<main><div class="wrap">
+<article class="post">
+<p class="chips"><a class="chip" href="/blog/category/how-to-fly/">How to fly</a><a class="chip" href="/blog/category/dev-diary/">Dev diary</a></p>
+<h1>Crashes, ejecting and the counters</h1>
+<div class="meta"><time datetime="2026-12-10T10:59+08:00">10 December 2026</time> · 1 min read</div>
+<p class="lede">What happens in the sim when things go wrong, how to eject, and how the sim keeps score.</p>
+<figure class="hero"><img src="/blog/img/s28-eject.jpg" width="1280" height="720" alt="HMAS Melbourne from the orbit camera in warm afternoon light, the ship steaming away to port."><figcaption>Screenshot from the sim. Orbit camera, 16:30, sea state 4, ship at 20 kn.</figcaption></figure>
+<p>Carrier aviation is dangerous, and the sim tells you so plainly. When something goes wrong, the message says what happened.</p>
+<h2>Crashes</h2>
+<ul>
+<li><strong>Fatal.</strong> The aircraft is lost and the pilot is killed. A fireball or splash marks where it ended.</li>
+<li><strong>Survivable.</strong> For a tail strike or a nose-first touchdown the sim says "Aircraft damaged. Pilot survived."</li>
+<li><strong>On deck.</strong> Hitting a parked aircraft, a tractor, the island, a towed aircraft, the parked helicopter or an open lift well is fatal above about 23 kn and survivable below it.</li>
+</ul>
+<p>A few seconds later you are reset on the catapult.</p>
+<p>The reasons and limits are in <a href="/blog/wires-bolters-and-the-hook/">arrestor wires, bolters and the hook</a>.</p>
+<h2>Ejecting</h2>
+<p>Press <kbd>X</kbd> twice. The first press shows "Press X again to eject" for about a second and a half. The second fires the seat.</p>
+<ul>
+<li>The canopy goes first.</li>
+<li>The pilot leaves the aircraft in a rocket seat. A drogue parachute steadies the seat, the pilot separates from it, and a main parachute opens. The camera follows. The stages are in <a href="/blog/a-jointed-pilot-and-a-longer-ejection/">a jointed pilot and a longer ejection</a>.</li>
+<li>Too low, with the parachute not yet open, the pilot is killed. Otherwise the pilot is picked up from the water or lands on the deck.</li>
+<li>The aircraft carries on and crashes without a pilot. It is counted as lost, but the pilot is not counted as killed.</li>
+</ul>
+<h2>The counters</h2>
+<p>Three numbers at the bottom left of the screen:</p>
+<table>
+<thead>
+<tr>
+<th>Counter</th>
+<th>Counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TRAPS</td>
+<td>Arrested landings</td>
+</tr>
+<tr>
+<td>AIRCRAFT LOST</td>
+<td>Aircraft destroyed, including after an ejection</td>
+</tr>
+<tr>
+<td>PILOTS LOST</td>
+<td>Pilots killed in a crash while still aboard</td>
+</tr>
+</tbody>
+</table>
+<h2>A note on tone</h2>
+<p>The counters are a game mechanic. Real losses were real people, and the ship's history includes accidents with loss of life. History posts about them will be written carefully, with official sources.</p>
+<aside class="panel cta"><p>Launch from the catapult, fly the pattern and land on the angled deck, in your browser.</p><a class="btn" href="/">Fly the sim</a></aside>
+
+<div class="share" data-url="https://ranairwing.com/blog/crashes-and-ejecting/" data-title="Crashes, ejecting and the counters" data-slug="crashes-and-ejecting"><span class="label">Share</span><a data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Franairwing.com%2Fblog%2Fcrashes-and-ejecting%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a><a data-method="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Franairwing.com%2Fblog%2Fcrashes-and-ejecting%2F&text=Crashes%2C%20ejecting%20and%20the%20counters" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a><a data-method="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Franairwing.com%2Fblog%2Fcrashes-and-ejecting%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a><a data-method="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Franairwing.com%2Fblog%2Fcrashes-and-ejecting%2F&title=Crashes%2C%20ejecting%20and%20the%20counters" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a><a data-method="email" href="mailto:?subject=Crashes%2C%20ejecting%20and%20the%20counters&body=https%3A%2F%2Franairwing.com%2Fblog%2Fcrashes-and-ejecting%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Email">Email</a><button type="button" data-copy>Copy link</button><button type="button" data-native hidden>Share…</button></div>
+<p class="meta">Filed under <a href="/blog/category/how-to-fly/">How to fly</a>, <a href="/blog/category/dev-diary/">Dev diary</a></p>
+<nav class="adj" aria-label="More posts"><a class="prev" href="/blog/september-1980-the-indian-ocean-deployment/"><span class="label">&larr; Previous</span><span>September 1980: the Indian Ocean deployment</span></a><span></span></nav>
+<section class="related"><h3>More like this</h3><ul><li><a href="/blog/ten-mistakes-new-pilots-make/">Ten mistakes new pilots make</a> <span class="meta">· 9 December 2026</span></li><li><a href="/blog/roadmap-eras-and-aircraft/">Roadmap: eras, aircraft and what comes next</a> <span class="meta">· 8 December 2026</span></li><li><a href="/blog/reading-the-hud/">Reading the HUD</a> <span class="meta">· 6 December 2026</span></li></ul></section>
+</article>
+</div></main>
+<footer><div class="wrap">RAN Air Wing is an independent fan project. Screenshots are from the sim. <a href="/">Fly the sim</a> · <a href="/stats/">Stats</a> · <a href="/about.html">About</a> · <a href="/blog/feed.xml">RSS</a> · <a href="https://malgordon.com" rel="noopener">Another Mal Gordon creation</a></div></footer>
+<script src="/blog/share.js" defer></script>
+</body></html>
