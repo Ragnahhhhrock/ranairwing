@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Traps, losses and the stats panel · RAN Air Wing</title>
+<meta name="description" content="What the three counters count, when they reset, and what the sim sends to analytics.">
+<link rel="canonical" href="https://ranairwing.com/blog/the-stats-panel/">
+<link rel="alternate" type="application/rss+xml" title="RAN Air Wing dev blog" href="/blog/feed.xml">
+<link rel="stylesheet" href="/blog/style.css">
+<meta property="og:site_name" content="RAN Air Wing">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Traps, losses and the stats panel">
+<meta property="og:description" content="What the three counters count, when they reset, and what the sim sends to analytics.">
+<meta property="og:url" content="https://ranairwing.com/blog/the-stats-panel/">
+<meta property="og:image" content="https://ranairwing.com/blog/img/s31-stats.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Traps, losses and the stats panel">
+<meta name="twitter:description" content="What the three counters count, when they reset, and what the sim sends to analytics.">
+<meta name="twitter:image" content="https://ranairwing.com/blog/img/s31-stats.jpg">
+<meta name="theme-color" content="#0b1622">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Traps, losses and the stats panel", "description": "What the three counters count, when they reset, and what the sim sends to analytics.", "datePublished": "2026-12-13T08:59+08:00", "dateModified": "2026-12-13T08:59+08:00", "image": "https://ranairwing.com/blog/img/s31-stats.jpg", "mainEntityOfPage": "https://ranairwing.com/blog/the-stats-panel/", "author": {"@type": "Person", "name": "Mal Gordon"}, "publisher": {"@type": "Organization", "name": "RAN Air Wing"}}</script><meta property="article:published_time" content="2026-12-13T08:59+08:00"><meta property="article:tag" content="How to fly"><meta property="article:tag" content="Dev diary">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H0ZE9XML6B"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-H0ZE9XML6B');</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/blog/">RAN Air Wing<small>HMAS Melbourne (R21) flight sim · dev blog</small></a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/stats/">Stats</a><a href="/about.html">About</a><a href="/blog/feed.xml">RSS</a><a class="btn" href="/">Fly the sim</a></nav>
+</div></header>
+<main><div class="wrap">
+<article class="post">
+<p class="chips"><a class="chip" href="/blog/category/how-to-fly/">How to fly</a><a class="chip" href="/blog/category/dev-diary/">Dev diary</a></p>
+<h1>Traps, losses and the stats panel</h1>
+<div class="meta"><time datetime="2026-12-13T08:59+08:00">13 December 2026</time> · 1 min read</div>
+<p class="lede">What the three counters count, when they reset, and what the sim sends to analytics.</p>
+<figure class="hero"><img src="/blog/img/s31-stats.jpg" width="1280" height="720" alt="The cockpit view on the catapult with the stats panel showing traps, aircraft lost and pilots lost at zero."><figcaption>Screenshot from the sim. Cockpit camera, 16:30, sea state 3, ship at 22 kn.</figcaption></figure>
+<p>The panel at the bottom left of the screen shows the ship's readouts and, at the bottom, three counters.</p>
+<h2>What they count</h2>
+<ul>
+<li><strong>TRAPS.</strong> Every arrested landing.</li>
+<li><strong>AIRCRAFT LOST.</strong> Every aircraft destroyed, including after an ejection.</li>
+<li><strong>PILOTS LOST.</strong> Every pilot killed while still aboard.</li>
+</ul>
+<p>See <a href="/blog/crashes-and-ejecting/">crashes, ejecting and the counters</a> for the cases.</p>
+<h2>When they reset</h2>
+<p>The counters live in the page, not in your browser's storage, so reloading the page sets them to zero. The sim does not save scores or progress.</p>
+<h2>What the sim sends</h2>
+<p>The sim sends anonymous gameplay events to Google Analytics: for example a launch, a trap with the wire number and sink rate, a bolter, a crash with its reason, an ejection, a camera change, and the start and finish of the tutorial. That tells us which parts of the sim people use and where they fail, and so what to fix first. The events describe what happened in the sim, not who you are.</p>
+<h2>Using it as a goal</h2>
+<p>A simple challenge: three traps in a row, without a bolter, at sea state 4. The counter does not track streaks, so you will have to keep count yourself.</p>
+<aside class="panel cta"><p>Launch from the catapult, fly the pattern and land on the angled deck, in your browser.</p><a class="btn" href="/">Fly the sim</a></aside>
+
+<div class="share" data-url="https://ranairwing.com/blog/the-stats-panel/" data-title="Traps, losses and the stats panel" data-slug="the-stats-panel"><span class="label">Share</span><a data-method="facebook" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Franairwing.com%2Fblog%2Fthe-stats-panel%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Facebook">Facebook</a><a data-method="x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Franairwing.com%2Fblog%2Fthe-stats-panel%2F&text=Traps%2C%20losses%20and%20the%20stats%20panel" target="_blank" rel="noopener noreferrer" aria-label="Share on X">X</a><a data-method="linkedin" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Franairwing.com%2Fblog%2Fthe-stats-panel%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on LinkedIn">LinkedIn</a><a data-method="reddit" href="https://www.reddit.com/submit?url=https%3A%2F%2Franairwing.com%2Fblog%2Fthe-stats-panel%2F&title=Traps%2C%20losses%20and%20the%20stats%20panel" target="_blank" rel="noopener noreferrer" aria-label="Share on Reddit">Reddit</a><a data-method="email" href="mailto:?subject=Traps%2C%20losses%20and%20the%20stats%20panel&body=https%3A%2F%2Franairwing.com%2Fblog%2Fthe-stats-panel%2F" target="_blank" rel="noopener noreferrer" aria-label="Share on Email">Email</a><button type="button" data-copy>Copy link</button><button type="button" data-native hidden>Share…</button></div>
+<p class="meta">Filed under <a href="/blog/category/how-to-fly/">How to fly</a>, <a href="/blog/category/dev-diary/">Dev diary</a></p>
+<nav class="adj" aria-label="More posts"><a class="prev" href="/blog/1982-84-in-reserve-at-bradley-s-head/"><span class="label">&larr; Previous</span><span>1982-84: in reserve at Bradley&#x27;s Head</span></a><span></span></nav>
+<section class="related"><h3>More like this</h3><ul><li><a href="/blog/how-we-write-and-correct/">How we write: sources and corrections</a> <span class="meta">· 12 December 2026</span></li><li><a href="/blog/crashes-and-ejecting/">Crashes, ejecting and the counters</a> <span class="meta">· 10 December 2026</span></li><li><a href="/blog/ten-mistakes-new-pilots-make/">Ten mistakes new pilots make</a> <span class="meta">· 9 December 2026</span></li></ul></section>
+</article>
+</div></main>
+<footer><div class="wrap">RAN Air Wing is an independent fan project. Screenshots are from the sim. <a href="/">Fly the sim</a> · <a href="/stats/">Stats</a> · <a href="/about.html">About</a> · <a href="/blog/feed.xml">RSS</a> · <a href="https://malgordon.com" rel="noopener">Another Mal Gordon creation</a></div></footer>
+<script src="/blog/share.js" defer></script>
+</body></html>
