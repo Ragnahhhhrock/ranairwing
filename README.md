@@ -11,3 +11,5 @@ A browser flight simulator of HMAS Melbourne (R21) and her air wing, set 1977-19
 Blog build: `pip install markdown pyyaml pillow playwright`, then `python3 tools/blog/build.py` (`--all` previews future posts).
 
 Found a mistake in the sim or a post? Open an issue.
+
+[![Part of 30 Products 30 Days](https://30products30days.com/brand/logos/launch-badge.svg)](https://30products30days.com/?ref=badge) Part of [30 Products 30 Days](https://30products30days.com/?ref=badge).
