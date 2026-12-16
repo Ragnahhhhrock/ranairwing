@@ -71,7 +71,8 @@ def iso(d): return d.astimezone(AWST).isoformat(timespec="minutes")
 def url(path): return SITE + path
 
 GA_SNIPPET = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA}');</script>"""
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','{GA}');</script>
+<script defer src="https://sea.marcusholmes.me/s.js" data-t="g39pkiuu"></script>"""
 
 def page(title, desc, path, body, og_img=None, og_type="website", extra_head=""):
     full_title = title if title.startswith("HMAS") else f"{title} · RAN Air Wing"
